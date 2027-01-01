@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arsh's planner</title>
+<meta name="description" content="A paper-cut forest planner for college and life. Everything you write stays on your own device.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#14261c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Arsh">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Covered+By+Your+Grace&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="planner.css">
+</head>
+<body data-v="home">
+<header>
+  <a href="#home" id="cover">Cover</a>
+  <button data-a="menu" id="menuBtn">Pages</button>
+  <p id="joke" class="hand">we are so doing this</p>
+  <span id="saved" role="status"></span>
+  <button data-a="find" id="findBtn">Find</button>
+  <button data-a="settings" id="setBtn">Make it mine</button>
+</header>
+<main id="main"></main>
+<footer id="foot"></footer>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="art.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+<script src="life.js"></script>
+</body>
+</html>
