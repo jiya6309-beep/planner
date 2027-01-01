@@ -9,7 +9,7 @@ const monday = s => plus(s, -((dt(s).getDay() + 6) % 7));
 const fmt = (s, o) => dt(s).toLocaleDateString('en-GB', o), nice = s => fmt(s, { weekday: 'short', day: 'numeric', month: 'short' });
 const inr = n => '₹' + Math.round(n).toLocaleString('en-IN'), isDate = s => /^\d{4}-\d\d-\d\d$/.test(s || '');
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
-const PAGES = [['home', 'Cover'], ['today', 'Today'], ['week', 'My week'], ['month', 'Monthly tracker'], ['season', '12 weeks'], ['dump', 'Brain dump'], ['college', 'College'], ['attend', 'Attendance'], ['grades', 'Grades'], ['hustle', 'Hustle'], ['money', 'Coffee money'], ['people', 'My people'], ['yap', 'Yap pages'], ['body', 'Fitness'], ['soft', 'Soft life'], ['plans', 'Plans'], ['me', 'All about me']];
+const PAGES = [['home', 'Cover'], ['today', 'Today'], ['week', 'My week'], ['month', 'Monthly tracker'], ['season', '12 weeks'], ['dump', 'Brain dump'], ['college', 'College'], ['attend', 'Attendance'], ['grades', 'Grades'], ['hustle', 'Hustle'], ['money', 'Chai fund'], ['people', 'My people'], ['yap', 'Yap pages'], ['body', 'Fitness'], ['soft', 'Soft life'], ['plans', 'Plans'], ['me', 'All about me']];
 // The 12 life categories: id, name, question to answer, background, text colour
 const CATS = [
   ['study', 'Studies and grades', 'Which subjects, and what result would make you proud?', '#1e3528', '#f3ead9'],
@@ -27,7 +27,7 @@ const CATS = [
 const cat = id => CATS.find(c => c[0] == id);
 const catOpts = v => '<option value="">No category</option>' + CATS.map(c => `<option value="${c[0]}"${c[0] == v ? ' selected' : ''}>${c[1]}</option>`).join('');
 const opts = (a, v) => a.map(x => `<option${x == v ? ' selected' : ''}>${h(x)}</option>`).join('');
-const SPEND = ['Canteen', 'Coffee', 'Auto and bus', 'Xerox and stationery', 'Recharge', 'Groceries', 'Shopping', 'Fun', 'Fees', 'Other'];
+const SPEND = ['Canteen', 'Chai', 'Auto and bus', 'Xerox and stationery', 'Recharge', 'Groceries', 'Shopping', 'Fun', 'Fees', 'Other'];
 const LISTS = ['Books', 'To watch', 'Music and podcasts', 'Places', 'Wishlist'];
 const HABITS = ['Move my body', 'Read 10 pages', 'Skincare', 'Study 1 hour', 'Phone away at night', 'Water first, then coffee'];
 const DUES = ['Assignment', 'Exam', 'Quiz', 'Lab', 'Viva', 'Project'];
