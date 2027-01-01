@@ -1,4 +1,4 @@
-# Arsh's planner
+# planner
 
 A paper-cut forest planner for college and life. It works on phones, tablets and laptops, and without internet after the first visit.
 
